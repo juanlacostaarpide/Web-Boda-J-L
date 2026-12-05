@@ -67,8 +67,8 @@ genera el propio Google Forms al pulsar "Enviar").
   cualquiera; solo actualiza la ruta correspondiente en `index.html` (hero,
   "La boda", galería, etc.). Se recomienda que no pesen más de ~500 KB cada
   una para que la web cargue rápido en el móvil.
-- **Fecha límite de confirmación** — aparece en la sección RSVP
-  ("antes del 15 de junio de 2027"); cambiadla en `index.html` si hace falta.
+- **Fecha límite de confirmación** — la web ya no muestra ninguna; si se quiere
+  volver a ponerla, va en la frase de la sección RSVP de `index.html`.
 
 ## Desarrollo local
 
