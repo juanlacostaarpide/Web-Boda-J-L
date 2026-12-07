@@ -47,7 +47,7 @@
       "planning.title": "Schedule",
       "planning.ceremonia": "Ceremony at the Church of the Assumption of Our Lady",
       "planning.coctel": "Cocktails and dinner",
-      "planning.baile": "First dance and party",
+      "planning.baile": "First dance",
       "planning.adoracion": "Thanksgiving Eucharistic Adoration",
       "planning.thanks": "Thank you so much for being with us on this special day. Your love, presence, and prayers are the greatest gift we could receive as we begin this new journey together.",
 
@@ -129,7 +129,7 @@
       "planning.title": "Programme",
       "planning.ceremonia": "Cérémonie à l'église de l'Assomption de Notre-Dame",
       "planning.coctel": "Cocktail et dîner",
-      "planning.baile": "Ouverture du bal et fête",
+      "planning.baile": "Ouverture du bal",
       "planning.adoracion": "Adoration eucharistique d'action de grâce",
       "planning.thanks": "Merci beaucoup de nous accompagner en ce jour si spécial. Votre affection, votre présence et vos prières sont le plus beau cadeau que nous puissions recevoir pour commencer ensemble ce nouveau chemin.",
 
