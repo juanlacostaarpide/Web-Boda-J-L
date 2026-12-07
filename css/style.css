@@ -156,18 +156,21 @@ a { color: inherit; text-decoration: none; }
   width: 28px;
   height: 35px;
   margin-left: 4px;
+  background-color: var(--ink);
   -webkit-mask-image: url('../assets/img/icon-pareja.png?v=2');
           mask-image: url('../assets/img/icon-pareja.png?v=2');
 }
 .plan-icon-iglesia {
   width: 44px;
   height: 28px;
+  background-color: var(--ink);
   -webkit-mask-image: url('../assets/img/icon-iglesia.png');
           mask-image: url('../assets/img/icon-iglesia.png');
 }
 .plan-icon-coctel {
   width: 46px;
   height: 45px;
+  background-color: var(--ink);
   -webkit-mask-image: url('../assets/img/icon-coctel.png');
           mask-image: url('../assets/img/icon-coctel.png');
 }
