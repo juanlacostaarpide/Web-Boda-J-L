@@ -100,63 +100,103 @@ a { color: inherit; text-decoration: none; }
 .light strong { color: var(--cream); }
 
 /* ==========================================================================
-   Planning (timeline)
+   Planning (camino de huellas en zigzag)
    ========================================================================== */
-.timeline {
+:root {
+  --footprint-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 40'%3E%3Cellipse cx='16' cy='26' rx='9' ry='13'/%3E%3Ccircle cx='7' cy='11' r='3'/%3E%3Ccircle cx='13' cy='5.5' r='3.3'/%3E%3Ccircle cx='19.5' cy='4.5' r='3.3'/%3E%3Ccircle cx='25.5' cy='6.5' r='3'/%3E%3Ccircle cx='29' cy='11.5' r='2.5'/%3E%3C/svg%3E");
+}
+
+.path {
   position: relative;
   max-width: 440px;
-  margin: 50px auto 44px;
+  margin: 56px auto 44px;
   padding: 0;
   list-style: none;
 }
-.timeline::before {
-  content: '';
-  position: absolute;
-  left: 94px;
-  top: 10px;
-  bottom: 10px;
-  width: 1px;
-  background: var(--border);
-}
-.timeline-item {
+
+.path-step {
   position: relative;
   display: flex;
-  align-items: baseline;
-  padding: 16px 0;
+  align-items: center;
+  gap: 22px;
+  padding: 28px 0;
 }
-.timeline-item::before {
+
+.path-marker {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 68px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.3s ease;
+}
+/* Cada parada se desplaza a un lado, como pisadas que serpentean */
+.path-step:nth-child(odd) .path-marker { transform: translateX(-15px); }
+.path-step:nth-child(even) .path-marker { transform: translateX(15px); }
+
+.path-icon {
+  font-size: 1.65rem;
+  line-height: 1;
+  filter: saturate(0.8) sepia(0.18);
+}
+.path-icon-couple { font-size: 1.3rem; letter-spacing: -0.14em; }
+.path-time {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+  letter-spacing: 0.03em;
+}
+.path-event {
+  flex: 1;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+/* Huellas de pies alternos entre cada parada, siguiendo el zigzag */
+.path-step:not(:last-child)::before,
+.path-step:not(:last-child)::after {
   content: '';
   position: absolute;
-  left: 94px;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--gold);
-  border: 3px solid var(--bg);
-  z-index: 1;
+  bottom: -4px;
+  width: 12px;
+  height: 15px;
+  background-color: var(--gold);
+  -webkit-mask-image: var(--footprint-mask);
+          mask-image: var(--footprint-mask);
+  -webkit-mask-size: contain;
+          mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+  opacity: 0.5;
 }
-.timeline-time {
-  flex: 0 0 66px;
-  text-align: right;
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  color: var(--gold-dark);
-}
-.timeline-event {
-  flex: 1;
-  padding-left: 28px;
-  color: var(--ink-soft);
-}
+/* de izquierda (impar) a derecha (par): la senda avanza hacia la derecha */
+.path-step:nth-child(odd):not(:last-child)::before { left: 24px; transform: rotate(20deg); }
+.path-step:nth-child(odd):not(:last-child)::after  { left: 42px; transform: rotate(-16deg) scaleX(-1); }
+/* de derecha (par) a izquierda (impar): la senda vuelve hacia la izquierda */
+.path-step:nth-child(even):not(:last-child)::before { left: 42px; transform: rotate(-20deg) scaleX(-1); }
+.path-step:nth-child(even):not(:last-child)::after  { left: 24px; transform: rotate(16deg); }
+
 .planning-thanks { font-style: italic; }
 
 @media (max-width: 520px) {
-  .timeline { max-width: 320px; }
-  .timeline::before { left: 70px; }
-  .timeline-item::before { left: 70px; }
-  .timeline-time { flex-basis: 46px; font-size: 1.05rem; }
-  .timeline-event { padding-left: 20px; font-size: 0.92rem; }
+  .path { max-width: 300px; }
+  .path-step { gap: 14px; padding: 22px 0; }
+  .path-step:nth-child(odd) .path-marker { transform: translateX(-9px); }
+  .path-step:nth-child(even) .path-marker { transform: translateX(9px); }
+  .path-marker { flex-basis: 54px; }
+  .path-icon { font-size: 1.3rem; }
+  .path-icon-couple { font-size: 1.05rem; }
+  .path-time { font-size: 0.85rem; }
+  .path-event { font-size: 0.9rem; }
+  .path-step:nth-child(odd):not(:last-child)::before { left: 18px; }
+  .path-step:nth-child(odd):not(:last-child)::after  { left: 32px; }
+  .path-step:nth-child(even):not(:last-child)::before { left: 32px; }
+  .path-step:nth-child(even):not(:last-child)::after  { left: 18px; }
 }
 
 /* Reveal-on-scroll */
