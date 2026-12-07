@@ -717,3 +717,123 @@ a { color: inherit; text-decoration: none; }
   .section { padding: 76px 0; }
   .rsvp-form { padding: 28px 22px; }
 }
+
+/* ===== COLOR LAB TEMPORAL — quitar junto con el HTML cuando se decida ===== */
+.color-lab-label {
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin: 40px 0 16px;
+  padding-top: 24px;
+  border-top: 2px dashed var(--border);
+  color: var(--ink);
+}
+.plan-list.color-lab-label { border: none; }
+
+.cmp-1 .plan-icon-img,
+.cmp-1 .plan-icon-custodia,
+.cmp-1 .plan-icon-pareja,
+.cmp-1 .plan-icon-iglesia,
+.cmp-1 .plan-icon-coctel {
+  background-color: #8a9680 !important;
+}
+.cmp-1 .plan-badge { background: rgba(138, 150, 128, 0.16) !important; }
+.cmp-1 .plan-num { color: #8a9680 !important; }
+.cmp-1 .plan-time { color: #8a9680 !important; }
+.cmp-1 .plan-card { background: rgb(239, 240, 237) !important; }
+
+.cmp-2 .plan-icon-img,
+.cmp-2 .plan-icon-custodia,
+.cmp-2 .plan-icon-pareja,
+.cmp-2 .plan-icon-iglesia,
+.cmp-2 .plan-icon-coctel {
+  background-color: #9aa08f !important;
+}
+.cmp-2 .plan-badge { background: rgba(154, 160, 143, 0.16) !important; }
+.cmp-2 .plan-num { color: #9aa08f !important; }
+.cmp-2 .plan-time { color: #9aa08f !important; }
+.cmp-2 .plan-card { background: rgb(241, 242, 239) !important; }
+
+.cmp-3 .plan-icon-img,
+.cmp-3 .plan-icon-custodia,
+.cmp-3 .plan-icon-pareja,
+.cmp-3 .plan-icon-iglesia,
+.cmp-3 .plan-icon-coctel {
+  background-color: #5f6e55 !important;
+}
+.cmp-3 .plan-badge { background: rgba(95, 110, 85, 0.16) !important; }
+.cmp-3 .plan-num { color: #5f6e55 !important; }
+.cmp-3 .plan-time { color: #5f6e55 !important; }
+.cmp-3 .plan-card { background: rgb(233, 235, 231) !important; }
+
+.cmp-4 .plan-icon-img,
+.cmp-4 .plan-icon-custodia,
+.cmp-4 .plan-icon-pareja,
+.cmp-4 .plan-icon-iglesia,
+.cmp-4 .plan-icon-coctel {
+  background-color: #aebfa0 !important;
+}
+.cmp-4 .plan-badge { background: rgba(174, 191, 160, 0.16) !important; }
+.cmp-4 .plan-num { color: #aebfa0 !important; }
+.cmp-4 .plan-time { color: #aebfa0 !important; }
+.cmp-4 .plan-card { background: rgb(244, 246, 242) !important; }
+
+.cmp-5 .plan-icon-img,
+.cmp-5 .plan-icon-custodia,
+.cmp-5 .plan-icon-pareja,
+.cmp-5 .plan-icon-iglesia,
+.cmp-5 .plan-icon-coctel {
+  background-color: #bbd3c3 !important;
+}
+.cmp-5 .plan-badge { background: rgba(187, 211, 195, 0.16) !important; }
+.cmp-5 .plan-num { color: #bbd3c3 !important; }
+.cmp-5 .plan-time { color: #bbd3c3 !important; }
+.cmp-5 .plan-card { background: rgb(245, 249, 247) !important; }
+
+.cmp-6 .plan-icon-img,
+.cmp-6 .plan-icon-custodia,
+.cmp-6 .plan-icon-pareja,
+.cmp-6 .plan-icon-iglesia,
+.cmp-6 .plan-icon-coctel {
+  background-color: #b1c19a !important;
+}
+.cmp-6 .plan-badge { background: rgba(177, 193, 154, 0.16) !important; }
+.cmp-6 .plan-num { color: #b1c19a !important; }
+.cmp-6 .plan-time { color: #b1c19a !important; }
+.cmp-6 .plan-card { background: rgb(244, 246, 241) !important; }
+
+.cmp-7 .plan-icon-img,
+.cmp-7 .plan-icon-custodia,
+.cmp-7 .plan-icon-pareja,
+.cmp-7 .plan-icon-iglesia,
+.cmp-7 .plan-icon-coctel {
+  background-color: #b1cca8 !important;
+}
+.cmp-7 .plan-badge { background: rgba(177, 204, 168, 0.16) !important; }
+.cmp-7 .plan-num { color: #b1cca8 !important; }
+.cmp-7 .plan-time { color: #b1cca8 !important; }
+.cmp-7 .plan-card { background: rgb(244, 248, 243) !important; }
+
+.cmp-8 .plan-icon-img,
+.cmp-8 .plan-icon-custodia,
+.cmp-8 .plan-icon-pareja,
+.cmp-8 .plan-icon-iglesia,
+.cmp-8 .plan-icon-coctel {
+  background-color: #c0cab9 !important;
+}
+.cmp-8 .plan-badge { background: rgba(192, 202, 185, 0.16) !important; }
+.cmp-8 .plan-num { color: #c0cab9 !important; }
+.cmp-8 .plan-time { color: #c0cab9 !important; }
+.cmp-8 .plan-card { background: rgb(246, 248, 245) !important; }
+
+.cmp-9 .plan-icon-img,
+.cmp-9 .plan-icon-custodia,
+.cmp-9 .plan-icon-pareja,
+.cmp-9 .plan-icon-iglesia,
+.cmp-9 .plan-icon-coctel {
+  background-color: #bac2a3 !important;
+}
+.cmp-9 .plan-badge { background: rgba(186, 194, 163, 0.16) !important; }
+.cmp-9 .plan-num { color: #bac2a3 !important; }
+.cmp-9 .plan-time { color: #bac2a3 !important; }
+.cmp-9 .plan-card { background: rgb(245, 246, 242) !important; }
