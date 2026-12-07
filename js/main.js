@@ -15,13 +15,23 @@
   /* Sticky nav                                                          */
   /* ------------------------------------------------------------------ */
   var nav = document.getElementById("nav");
+  var lastScrollY = window.scrollY;
 
   function onScroll() {
-    if (window.scrollY > 60) {
+    var y = window.scrollY;
+
+    if (y > 60) {
       nav.classList.add("scrolled");
     } else {
       nav.classList.remove("scrolled");
     }
+
+    if (y > lastScrollY && y > 120) {
+      nav.classList.add("nav-hidden");
+    } else {
+      nav.classList.remove("nav-hidden");
+    }
+    lastScrollY = y;
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
