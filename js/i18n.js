@@ -43,6 +43,14 @@
       "dress.formal": "Formal attire",
       "dress.lede": "White, beige, and similar<br>shades are reserved<br>for the bride.",
 
+      "planning.eyebrow": "The day, step by step",
+      "planning.title": "Schedule",
+      "planning.ceremonia": "Ceremony at the Church of the Assumption of Our Lady",
+      "planning.coctel": "Cocktails and dinner",
+      "planning.baile": "First dance and party",
+      "planning.adoracion": "Thanksgiving Eucharistic Adoration",
+      "planning.thanks": "Thank you so much for being with us on this special day. Your love, presence, and prayers are the greatest gift we could receive as we begin this new journey together.",
+
       "regalo.note": "Also... if you'd like to arrange a surprise for the couple, you can contact:<br><strong>Andrea Ruiz de Arcaute</strong> — 682 84 97 75",
       "regalo.title": "Thank you",
       "regalo.p": "For us, the greatest gift will be having you there, but if you'd like to help us start this new chapter, you can do so here:",
@@ -116,6 +124,14 @@
       "dress.title": "Tenue vestimentaire",
       "dress.formal": "Tenue de soirée",
       "dress.lede": "Le blanc, le beige et les<br>teintes similaires sont réservés<br>à la mariée.",
+
+      "planning.eyebrow": "La journée, étape par étape",
+      "planning.title": "Programme",
+      "planning.ceremonia": "Cérémonie à l'église de l'Assomption de Notre-Dame",
+      "planning.coctel": "Cocktail et dîner",
+      "planning.baile": "Ouverture du bal et fête",
+      "planning.adoracion": "Adoration eucharistique d'action de grâce",
+      "planning.thanks": "Merci beaucoup de nous accompagner en ce jour si spécial. Votre affection, votre présence et vos prières sont le plus beau cadeau que nous puissions recevoir pour commencer ensemble ce nouveau chemin.",
 
       "regalo.note": "Par ailleurs... si vous souhaitez préparer une surprise pour les mariés, vous pouvez contacter :<br><strong>Andrea Ruiz de Arcaute</strong> — 682 84 97 75",
       "regalo.title": "Merci",

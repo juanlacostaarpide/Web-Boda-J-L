@@ -99,6 +99,66 @@ a { color: inherit; text-decoration: none; }
 .lede strong { color: var(--ink); font-weight: 500; }
 .light strong { color: var(--cream); }
 
+/* ==========================================================================
+   Planning (timeline)
+   ========================================================================== */
+.timeline {
+  position: relative;
+  max-width: 440px;
+  margin: 50px auto 44px;
+  padding: 0;
+  list-style: none;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 94px;
+  top: 10px;
+  bottom: 10px;
+  width: 1px;
+  background: var(--border);
+}
+.timeline-item {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  padding: 16px 0;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 94px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 3px solid var(--bg);
+  z-index: 1;
+}
+.timeline-time {
+  flex: 0 0 66px;
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--gold-dark);
+}
+.timeline-event {
+  flex: 1;
+  padding-left: 28px;
+  color: var(--ink-soft);
+}
+.planning-thanks { font-style: italic; }
+
+@media (max-width: 520px) {
+  .timeline { max-width: 320px; }
+  .timeline::before { left: 70px; }
+  .timeline-item::before { left: 70px; }
+  .timeline-time { flex-basis: 46px; font-size: 1.05rem; }
+  .timeline-event { padding-left: 20px; font-size: 0.92rem; }
+}
+
 /* Reveal-on-scroll */
 [data-reveal] {
   opacity: 0;
