@@ -58,9 +58,9 @@
       "rsvp.eyebrow": "Don't forget to check out the photo gallery below",
       "rsvp.title": "RSVP",
       "rsvp.lede": "Help us plan everything by confirming your attendance.",
-      "rsvp.langNote": "The form below is in Spanish — your browser's translate feature can help if you need it.",
-      "rsvp.iframeTitle": "RSVP form — Juan & Lucía's wedding",
-      "rsvp.formNote": "Form not loading? <a href=\"https://forms.gle/PqmwJbjWeXGgksp68\" target=\"_blank\" rel=\"noopener\">Open it in a separate tab</a>.",
+      "rsvp.cardName": "Juan & Lucía's wedding",
+      "rsvp.cardText": "Click the button to open the form in a new tab.",
+      "rsvp.cardButton": "RSVP",
 
       "galeria.eyebrow": "Moments",
       "galeria.title": "Gallery",
@@ -140,9 +140,9 @@
       "rsvp.eyebrow": "N'oubliez pas de regarder la galerie de photos plus bas",
       "rsvp.title": "Confirmer votre présence",
       "rsvp.lede": "Aidez-nous à tout organiser en confirmant votre présence.",
-      "rsvp.langNote": "Le formulaire ci-dessous est en espagnol — la fonction de traduction de votre navigateur peut vous aider si besoin.",
-      "rsvp.iframeTitle": "Formulaire de confirmation — Mariage de Juan et Lucía",
-      "rsvp.formNote": "Le formulaire ne se charge pas ? <a href=\"https://forms.gle/PqmwJbjWeXGgksp68\" target=\"_blank\" rel=\"noopener\">Ouvrez-le dans un nouvel onglet</a>.",
+      "rsvp.cardName": "Mariage de Juan et Lucía",
+      "rsvp.cardText": "Cliquez sur le bouton pour ouvrir le formulaire dans un nouvel onglet.",
+      "rsvp.cardButton": "Confirmer",
 
       "galeria.eyebrow": "Moments",
       "galeria.title": "Galerie",
@@ -236,11 +236,6 @@
         el.setAttribute(map.attr, (dict && dict[key] !== undefined) ? dict[key] : original);
       });
     });
-
-    var formLangNote = document.getElementById("formLangNote");
-    if (formLangNote) {
-      formLangNote.hidden = (lang === "es");
-    }
 
     document.querySelectorAll(".lang-btn").forEach(function (btn) {
       btn.classList.toggle("is-active", btn.getAttribute("data-lang") === lang);
