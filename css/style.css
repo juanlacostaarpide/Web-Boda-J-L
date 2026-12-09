@@ -170,6 +170,7 @@ a { color: inherit; text-decoration: none; }
           mask-position: center;
 }
 .plan-icon-custodia {
+  background-color: var(--ink);
   -webkit-mask-image: url('../assets/img/icon-custodia.png');
           mask-image: url('../assets/img/icon-custodia.png');
 }
