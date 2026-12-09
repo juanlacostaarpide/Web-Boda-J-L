@@ -49,6 +49,8 @@
       "planning.coctel": "Cocktails and dinner",
       "planning.baile": "First dance",
       "planning.adoracion": "Thanksgiving Eucharistic Adoration",
+      "planning.nextDay": "The next day",
+      "planning.desayuno": "Breakfast all together",
       "planning.thanks": "Thank you so much for being with us on this special day. Your love, presence, and prayers are the greatest gift we could receive as we begin this new journey together.",
 
       "regalo.note": "Also... if you'd like to arrange a surprise for the couple, you can contact:<br><strong>Andrea Ruiz de Arcaute</strong> — 682 84 97 75",
@@ -131,6 +133,8 @@
       "planning.coctel": "Cocktail et dîner",
       "planning.baile": "Ouverture du bal",
       "planning.adoracion": "Adoration eucharistique d'action de grâce",
+      "planning.nextDay": "Le lendemain",
+      "planning.desayuno": "Petit-déjeuner tous ensemble",
       "planning.thanks": "Merci beaucoup de nous accompagner en ce jour si spécial. Votre affection, votre présence et vos prières sont le plus beau cadeau que nous puissions recevoir pour commencer ensemble ce nouveau chemin.",
 
       "regalo.note": "Par ailleurs... si vous souhaitez préparer une surprise pour les mariés, vous pouvez contacter :<br><strong>Andrea Ruiz de Arcaute</strong> — 682 84 97 75",
