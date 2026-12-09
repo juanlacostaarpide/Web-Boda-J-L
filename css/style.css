@@ -170,13 +170,12 @@ a { color: inherit; text-decoration: none; }
           mask-position: center;
 }
 .plan-icon-custodia {
-  background-color: var(--ink);
   -webkit-mask-image: url('../assets/img/icon-custodia.png');
           mask-image: url('../assets/img/icon-custodia.png');
 }
 .plan-icon-pareja {
-  width: 28px;
-  height: 35px;
+  width: 38px;
+  height: 47px;
   margin-left: 4px;
   background-color: var(--ink);
   -webkit-mask-image: url('../assets/img/icon-pareja.png?v=2');
@@ -260,6 +259,7 @@ a { color: inherit; text-decoration: none; }
   .plan-badge svg { width: 24px; height: 24px; }
   .plan-icon-img { width: 21px; height: 29px; }
   .plan-icon-iglesia { width: 34px; height: 22px; }
+  .plan-icon-pareja { width: 29px; height: 36px; }
   .plan-icon-coctel { width: 36px; height: 35px; }
   .plan-num { font-size: 1.5rem; }
   .plan-event { font-size: 0.9rem; }
